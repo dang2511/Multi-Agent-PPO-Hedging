@@ -405,7 +405,7 @@ Multi-Agent-PPO-Hedging/
 ### Cài đặt
 
 ```bash
-git clone https://github.com/<your-username>/Multi-Agent-PPO-Hedging.git
+git clone https://github.com/dang2511/Multi-Agent-PPO-Hedging.git
 cd Multi-Agent-PPO-Hedging
 
 python -m venv .venv
