@@ -452,8 +452,8 @@ Seed được cố định cho `numpy` và `torch` (`set_seed`), và dữ liệu
 
 ## 13. Giấy phép và liên hệ
 
-- **Giấy phép:** MIT *(thay đổi nếu cần; thêm file `LICENSE` vào repository)*.
-- **Tác giả:** `<Cao Quang Đăng>` — `<caodang2511@gmail.com>` — `<https://github.com/dang2511>`.
+- **Giấy phép:** MIT 
+- **Tác giả:** `Cao Quang Đăng` — `caodang2511@gmail.com` — `https://github.com/dang2511`.
 
 > **Tuyên bố miễn trừ:** Đây là dự án nghiên cứu và mô phỏng phục vụ học thuật. Kết quả **không phải khuyến nghị đầu tư** và không nên dùng trực tiếp để giao dịch thực.
 
